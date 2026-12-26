@@ -61,37 +61,41 @@
 
 见同目录的 **`学习路线.md`**：从语法 → 面向对象 → 集合 → 异常/IO → 多线程 → JDBC → 项目，以及每个阶段该用哪些网站、怎么练。
 
-## Gitee 仓库（已配置 SSH，一键上传）
+## 代码仓库（Gitee + GitHub，已配置 SSH）
 
-- 仓库地址：https://gitee.com/ding-guobing/java-practice （目前是**私有**仓库，先用来练手）
-- 分支：`main`；远程：`git@gitee.com:ding-guobing/java-practice.git`
-- 已配置 SSH 公钥（`C:\Users\Administrator\.ssh\id_ed25519`），以后上传**不用再输密码**。
-- 第一次提交已推送成功：`初始化 Java 练习：Hello、输入、成绩统计`。
+- **GitHub（公开）**：https://github.com/ejxusfh/java-practice
+  - 远程名：`github`；地址：`git@github.com:ejxusfh/java-practice.git`
+- **Gitee（私有）**：https://gitee.com/ding-guobing/java-practice
+  - 远程名：`origin`；地址：`git@gitee.com:ding-guobing/java-practice.git`
+- 分支：`main`；两个仓库都已配置 SSH 公钥（`C:\Users\Administrator\.ssh\id_ed25519`），以后上传**不用再输密码**。
+- 已推送的提交：`bcae9e1` → `ed4293c` → `4514daf`（GitHub 和 Gitee 内容一致）。
 
 ### 改完代码怎么上传
 
-**方法 1（推荐）**：保存代码后，双击桌面「开源社区」→「上传到Gitee」，输入这次改了什么（直接回车用默认说明），等几秒显示“上传成功”即可。
+**方法 1（推荐）**：保存代码后，双击桌面「开源社区」→「上传代码」，输入这次改了什么（直接回车用默认说明），等几秒显示“上传成功”即可。脚本会**同时推送 Gitee 和 GitHub**。
 
 **方法 2（VS Code 里）**：
 1. 按 `Ctrl+Shift+G` 打开左侧“源代码管理”；
 2. 在消息框写这次改了什么（如“完成练习 3”）；
-3. 点“提交” → 再点“同步更改 / 推送”。
+3. 点“提交” → 再点“同步更改 / 推送”。（VS Code 默认推送当前跟踪的远程；要两个都推，用桌面「上传代码」最方便。）
 
 **方法 3（命令行）**：
 ```
 cd /d E:\deepseek\Java练习
 git add .
 git commit -m "这次改了什么"
-git push
+git push origin main
+git push github main
 ```
 
 ### 查看仓库
 
-双击桌面「开源社区」→「Gitee 仓库」，或浏览器打开 https://gitee.com/ding-guobing/java-practice （需要登录 Gitee）。
+- GitHub：桌面「开源社区」→「GitHub 仓库」，或打开 https://github.com/ejxusfh/java-practice （公开，不用登录也能看）
+- Gitee：桌面「开源社区」→「Gitee 仓库」，或打开 https://gitee.com/ding-guobing/java-practice （私有，需要登录 Gitee）
 
-### 以后想改成公开仓库
+### 以后想把 Gitee 也改成公开
 
-Gitee 对新账号发布公开内容有安全要求：需要先在「头像 → 设置 → 安全设置」里**绑定 QQ/微信**，或开启 **2FA（双因素认证）**，然后到仓库「管理」里把可见性改成公开。
+GitHub 仓库已经是公开的。Gitee 对新账号发布公开内容有安全要求：需要先在「头像 → 设置 → 安全设置」里**绑定 QQ/微信**，或开启 **2FA（双因素认证）**，然后到仓库「管理」里把可见性改成公开。
 
 ## 推荐网站（桌面「学习工具」里已加好快捷方式）
 
