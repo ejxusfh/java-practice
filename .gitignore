@@ -1,0 +1,6 @@
+﻿# 忽略编译产物和 IDE 配置
+*.class
+*.jar
+.idea/
+out/
+build/

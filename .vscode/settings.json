@@ -1,0 +1,14 @@
+{
+  "java.jdt.ls.java.home": "E:\\Java\\jdk-21",
+  "java.configuration.runtimes": [
+    { "name": "JavaSE-21", "path": "E:\\Java\\jdk-21", "default": true }
+  ],
+  "java.compile.nullAnalysis.mode": "disabled",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "editor.fontSize": 15,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "files.encoding": "utf8",
+  "files.autoSave": "afterDelay",
+  "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}
